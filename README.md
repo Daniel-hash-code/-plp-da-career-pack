@@ -39,6 +39,25 @@ Repository: https://github.com/Daniel-hash-code/plp-da-a2-rainfall-advisory.git
 
 A data analysis project involving rainfall records, missing-value treatment and preparation of information for rainfall advisory insights.
 
+## Featured GitHub Repositories
+
+The following projects are pinned on my GitHub profile to highlight my practical data analytics experience.
+
+1. **PesaPap Growth Analytics — PLP Capstone**  
+   https://github.com/Daniel-hash-code/plp-capstone-Fintech-and-Mobile-Money-Daniel-Njenga
+
+2. **Duka Sales and Agent Data Cleaning**  
+   https://github.com/Daniel-hash-code/plp-da-a3-duka-sales-and-agent-cleanup.git
+
+3. **Rainfall Advisory Data Analysis**  
+   https://github.com/Daniel-hash-code/plp-da-a2-rainfall-advisory.git
+
+GitHub Profile: https://github.com/Daniel-hash-code
+
+## LinkedIn Capstone Showcase
+
+https://lnkd.in/p/ds6pfx-S
+
 **Tools:** Python and pandas.
 
 ## Repository Contents
